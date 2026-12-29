@@ -158,6 +158,16 @@ a:hover {
   color: var(--text-muted);
 }
 
+.hero .actions {
+  margin-bottom: 12px;
+}
+
+.hero p.hero-note {
+  margin: 0 auto 40px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;
