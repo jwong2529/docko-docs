@@ -1,4 +1,4 @@
-# Docko
+# <img src="assets/icon.png" alt="Docko app icon" width="32" align="absmiddle" style="vertical-align: -6px; margin-right: 4px;" /> Docko
 
 A macOS app for setting custom static or animated images as its Dock icon.
 
