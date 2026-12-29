@@ -97,71 +97,92 @@
 
       <section id="screenshots" class="section">
         <div class="container">
-          <div class="section-header">
-            <h2>Screenshots</h2>
-            <p>Simple controls that stay out of your way.</p>
+          <div class="section-header showcase-header">
+            <h2>A closer look</h2>
           </div>
-          <div class="gallery">
-            <figure>
-              <div class="media-frame">
+
+          <div class="showcase" data-showcase>
+            <div class="showcase-controls">
+              <div class="segmented" role="tablist" aria-label="App screenshots">
+                <span class="segmented-indicator" aria-hidden="true"></span>
+                <button type="button" class="segmented-btn is-active" role="tab" id="tab-library" aria-selected="true" aria-controls="slide-library" data-index="0">Library</button>
+                <button type="button" class="segmented-btn" role="tab" id="tab-framing" aria-selected="false" aria-controls="slide-framing" tabindex="-1" data-index="1">Framing</button>
+                <button type="button" class="segmented-btn" role="tab" id="tab-motion" aria-selected="false" aria-controls="slide-motion" tabindex="-1" data-index="2">Motion</button>
+                <button type="button" class="segmented-btn" role="tab" id="tab-light" aria-selected="false" aria-controls="slide-light" tabindex="-1" data-index="3">Light Mode</button>
+                <button type="button" class="segmented-btn" role="tab" id="tab-schedule" aria-selected="false" aria-controls="slide-schedule" tabindex="-1" data-index="4">Auto-Change</button>
+                <button type="button" class="segmented-btn" role="tab" id="tab-import" aria-selected="false" aria-controls="slide-import" tabindex="-1" data-index="5">Import</button>
+              </div>
+            </div>
+
+            <div class="media-frame showcase-stage">
+              <figure class="showcase-slide is-active" role="tabpanel" id="slide-library" aria-labelledby="tab-library" data-caption="Switch between saved photos and GIFs in one click.">
                 <img
                   src="assets/01-grid.png"
                   alt="Docko main sticker grid with animated GIF and background-removed sticker icons"
-                  loading="lazy"
+                  width="1600"
+                  height="1000"
                 />
-              </div>
-              <figcaption>Switch between saved photos and GIFs in one click.</figcaption>
-            </figure>
-            <figure>
-              <div class="media-frame">
+              </figure>
+              <figure class="showcase-slide" role="tabpanel" id="slide-framing" aria-labelledby="tab-framing" aria-hidden="true" data-caption="Remove the background, then zoom, pan, and rotate to fit.">
                 <img
                   src="assets/02-framing.png"
                   alt="Docko Customize Sticker editor showing Framing controls for zoom and rotation"
+                  width="1600"
+                  height="1000"
                   loading="lazy"
                 />
-              </div>
-              <figcaption>Remove the background, then zoom, pan, and rotate to fit.</figcaption>
-            </figure>
-            <figure>
-              <div class="media-frame">
+              </figure>
+              <figure class="showcase-slide" role="tabpanel" id="slide-motion" aria-labelledby="tab-motion" aria-hidden="true" data-caption="Pick a frame style and an animation that plays right in your Dock.">
                 <img
                   src="assets/03-motion.png"
                   alt="Docko Customize Sticker editor showing Motion animations including Bounce, Float, Pulse, and Spin"
+                  width="1600"
+                  height="1000"
                   loading="lazy"
                 />
-              </div>
-              <figcaption>Pick a frame style and an animation that plays right in your Dock.</figcaption>
-            </figure>
-            <figure>
-              <div class="media-frame">
+              </figure>
+              <figure class="showcase-slide" role="tabpanel" id="slide-light" aria-labelledby="tab-light" aria-hidden="true" data-caption="Follows your macOS System, Light, or Dark appearance.">
                 <img
                   src="assets/04-light.png"
                   alt="Docko window and settings popover in Light mode"
+                  width="1600"
+                  height="1000"
                   loading="lazy"
                 />
-              </div>
-              <figcaption>Follows your macOS System, Light, or Dark appearance.</figcaption>
-            </figure>
-            <figure>
-              <div class="media-frame">
+              </figure>
+              <figure class="showcase-slide" role="tabpanel" id="slide-schedule" aria-labelledby="tab-schedule" aria-hidden="true" data-caption="Set icons to change automatically in order or at random.">
                 <img
                   src="assets/05-schedule.png"
                   alt="Docko settings popover with Auto-Change rotation enabled on a schedule"
+                  width="1600"
+                  height="1000"
                   loading="lazy"
                 />
-              </div>
-              <figcaption>Set icons to change automatically in order or at random.</figcaption>
-            </figure>
-            <figure>
-              <div class="media-frame">
+              </figure>
+              <figure class="showcase-slide" role="tabpanel" id="slide-import" aria-labelledby="tab-import" aria-hidden="true" data-caption="Add images by dragging them in, pasting with &#8984;V, or picking from Finder or Photos.">
                 <img
                   src="assets/06-import.png"
                   alt="Docko empty state showing drag and drop, paste, Choose File, and Photos import options"
+                  width="1600"
+                  height="1000"
                   loading="lazy"
                 />
-              </div>
-              <figcaption>Add images by dragging them in, pasting with &#8984;V, or picking from Finder or Photos.</figcaption>
-            </figure>
+              </figure>
+            </div>
+
+            <div class="showcase-footer">
+              <button type="button" class="icon-button" data-prev aria-label="Previous screenshot">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <p class="showcase-caption" aria-live="polite">Switch between saved photos and GIFs in one click.</p>
+              <button type="button" class="icon-button" data-next aria-label="Next screenshot">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
           </div>
         </div>
       </section>
@@ -193,5 +214,97 @@
         </div>
       </div>
     </footer>
+
+    <script>
+      (() => {
+        const root = document.querySelector("[data-showcase]");
+        if (!root) return;
+
+        const indicator = root.querySelector(".segmented-indicator");
+        const tabs = Array.from(root.querySelectorAll(".segmented-btn"));
+        const slides = Array.from(root.querySelectorAll(".showcase-slide"));
+        const caption = root.querySelector(".showcase-caption");
+        const prevBtn = root.querySelector("[data-prev]");
+        const nextBtn = root.querySelector("[data-next]");
+        const stage = root.querySelector(".showcase-stage");
+        let active = 0;
+
+        function moveIndicator(tab) {
+          indicator.style.width = tab.offsetWidth + "px";
+          indicator.style.transform = "translateX(" + tab.offsetLeft + "px)";
+        }
+
+        function setActive(index, focusTab) {
+          const next = (index + slides.length) % slides.length;
+          if (next === active && indicator.style.width) return;
+          active = next;
+
+          tabs.forEach((tab, i) => {
+            const isSelected = i === active;
+            tab.classList.toggle("is-active", isSelected);
+            tab.setAttribute("aria-selected", String(isSelected));
+            tab.tabIndex = isSelected ? 0 : -1;
+            if (isSelected && focusTab) tab.focus();
+          });
+
+          slides.forEach((slide, i) => {
+            const isSelected = i === active;
+            slide.classList.toggle("is-active", isSelected);
+            slide.setAttribute("aria-hidden", String(!isSelected));
+          });
+
+          caption.classList.add("is-fading");
+          window.setTimeout(() => {
+            caption.textContent = slides[active].dataset.caption || "";
+            caption.classList.remove("is-fading");
+          }, 120);
+
+          moveIndicator(tabs[active]);
+          tabs[active].scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+        }
+
+        tabs.forEach((tab, i) => {
+          tab.addEventListener("click", () => setActive(i, false));
+          tab.addEventListener("keydown", (event) => {
+            if (event.key === "ArrowRight") {
+              event.preventDefault();
+              setActive(active + 1, true);
+            } else if (event.key === "ArrowLeft") {
+              event.preventDefault();
+              setActive(active - 1, true);
+            } else if (event.key === "Home") {
+              event.preventDefault();
+              setActive(0, true);
+            } else if (event.key === "End") {
+              event.preventDefault();
+              setActive(slides.length - 1, true);
+            }
+          });
+        });
+
+        prevBtn.addEventListener("click", () => setActive(active - 1, false));
+        nextBtn.addEventListener("click", () => setActive(active + 1, false));
+
+        let touchStartX = null;
+        stage.addEventListener("touchstart", (event) => {
+          touchStartX = event.changedTouches[0].clientX;
+        }, { passive: true });
+        stage.addEventListener("touchend", (event) => {
+          if (touchStartX === null) return;
+          const delta = event.changedTouches[0].clientX - touchStartX;
+          touchStartX = null;
+          if (Math.abs(delta) > 40) {
+            setActive(delta < 0 ? active + 1 : active - 1, false);
+          }
+        }, { passive: true });
+
+        const updateLayout = () => moveIndicator(tabs[active]);
+        window.addEventListener("resize", updateLayout);
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(updateLayout);
+        }
+        requestAnimationFrame(updateLayout);
+      })();
+    </script>
   </body>
 </html>
